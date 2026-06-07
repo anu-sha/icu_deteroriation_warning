@@ -1,0 +1,14 @@
+google-cloud-bigquery
+google-cloud-bigquery-storage
+pandas-gbq
+pyarrow
+db-dtypes
+xgboost
+shap
+scikit-learn
+matplotlib
+seaborn
+joblib
+pandas
+numpy
+tqdm
